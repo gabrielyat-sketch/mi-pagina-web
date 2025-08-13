@@ -16,7 +16,7 @@ header {
 h1 {
     font-size: 3em;
     margin-bottom: 10px;
-    color: #66ccff;
+    color: #33ccff;
     text-shadow: 0 0 15px #00aaff;
     animation: fadeIn 2s ease-in-out;
 }
